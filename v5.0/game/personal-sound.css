@@ -1,0 +1,20 @@
+#personal-btn {background:#365c53;color:#f4e6bd;border:1px solid #c2b08077}
+#personal-btn:hover,#personal-btn:focus-visible {background:#477668}
+.personal-intro {font:21px/1.6 var(--serif);color:#304f42;padding:13px 0 20px}
+.personal-intro small {display:block;font:11px/1.7 var(--sans);color:#6a7e70;margin-top:5px}
+.personal-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.personal-grid article {display:flex;flex-direction:column;border:1px solid #b9c9bc;background:#e7ede6;padding:16px;min-width:0}
+.personal-grid span,.personal-grid b,.personal-grid strong {display:block}
+.personal-grid span {font-size:10px;color:#6d8174}
+.personal-grid b {font:30px/1.4 var(--serif);color:#284e40;margin-top:7px}
+.personal-grid strong {font:16px var(--serif);color:#8b6849}
+.personal-grid p {font-size:11px;line-height:1.7;color:#607668;margin:10px 0 17px}
+.personal-grid button {width:100%;background:#31594c;color:#fff;font-size:11px;padding:10px 7px;border-radius:2px;margin-top:auto}
+.personal-grid button:hover,.personal-grid button:focus-visible {background:#477869}
+@media(max-width:600px) {
+  #personal-btn {min-width:31px;width:31px;padding:6px 2px}
+  #personal-btn span {display:none}
+  #personal-btn:after {content:'音';font:18px var(--serif)}
+  .personal-grid {grid-template-columns:1fr}
+  .personal-grid article {padding:12px}
+}
