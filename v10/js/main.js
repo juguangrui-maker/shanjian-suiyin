@@ -157,6 +157,7 @@ const atlas = makeAtlas(renderer,canvas,garden,(area,spot)=>{
   if(world!==area)home()
   walkTo(spot)
 },home,showProfiles)
+canvas.addEventListener('webglcontextrestored',atlas.invalidate)
 let lamb,decorate,awards
 const travel = makeTravel(canvas,camera,()=>!gate.active&&!inside&&!listening&&!document.querySelector('dialog[open]')&&!atlas.active()&&!customer,
   ()=>{ if(!atlas.active() && !customer && !find('#action').hidden && !paused) find('#action').click() },()=>music.start())

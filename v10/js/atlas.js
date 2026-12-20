@@ -6,7 +6,7 @@ export function makeAtlas(renderer,canvas,main,visit,home,profiles){
   const layer=find('#atlas'), mini=find('#mini'), stamp=mini.querySelector('canvas')
   const camera=new T.OrthographicCamera(-30,30,30,-30,.1,168)
   const point=new T.Vector3()
-  let area,preview,origin,miniScale
+  let area,preview,origin,miniScale,redraw
   const active=()=>!layer.hidden
   function setup(place,small=false) {
     const ratio=small?1:innerWidth/innerHeight
@@ -76,6 +76,7 @@ export function makeAtlas(renderer,canvas,main,visit,home,profiles){
   }
   function layout(){
     if(!active())return
+    redraw=true
     const unit=innerHeight/(2*setup(area))
     layer.style.setProperty('--edge-x',(area.fair!=null?26:area===main?73:35)*unit+'px')
     layer.style.setProperty('--edge-z',(area.fair!=null?34:area===main?77:31)*unit+'px')
@@ -146,5 +147,10 @@ export function makeAtlas(renderer,canvas,main,visit,home,profiles){
   }
   addEventListener('resize',layout)
   addEventListener('keydown',event=>{if(active()&&event.key==='Escape')close()})
-  return {show,active,drawMini,draw(){render(area)},invalidate(){preview=null}}
+  function draw(){
+    if(!redraw)return
+    render(area)
+    redraw=false
+  }
+  return {show,active,drawMini,draw,invalidate(){preview=null;redraw=true}}
 }
