@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071522">
+  <meta name="description" content="提灯过山门，去太岁殿听一场岁乐，逛月下市集。手机与电脑在线玩，安卓可下载离线版。">
+  <meta property="og:title" content="太岁驾到 · 一灯入山 V11">
+  <meta property="og:description" content="送你一盏灯，一起进山听岁乐。">
+  <meta property="og:image" content="https://juguangrui-maker.github.io/shanjian-suiyin/v11/cover.jpg">
+  <title>太岁驾到 · 一灯入山 V11</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center;
+      padding: max(16px, env(safe-area-inset-top)) 0 max(24px, env(safe-area-inset-bottom));
+      background: radial-gradient(ellipse at 50% 34%, #163447, #071522 64%, #040d17);
+      color: #fff2d8; text-align: center; font: 16px/1.6 system-ui, sans-serif;
+    }
+    main { width: min(100%, 620px) }
+    img { display: block; width: 100%; height: auto; mask-image: radial-gradient(ellipse 69% 63%, black 55%, transparent 100%) }
+    header { font-family: "Songti SC", "STSong", "Noto Serif CJK SC", serif }
+    h1 { font-size: clamp(36px, 10vw, 48px); font-weight: 600; letter-spacing: .19em; text-indent: .19em; margin: 0 }
+    .chapter { margin: 0; font-size: 14px; letter-spacing: .22em; color: #f6cd86 }
+    .chapter::before, .chapter::after { content: ""; display: inline-block; width: 38px; height: 1px; vertical-align: middle; background: #b79765; margin: 0 13px }
+    nav { margin: 24px auto 16px; width: min(86%, 370px); display: grid; gap: 12px }
+    a { color: #ffdfaa; text-underline-offset: 4px; touch-action: manipulation }
+    a:focus-visible { outline: 3px solid white; outline-offset: 4px }
+    nav a { border: 1px solid #c6a57099; border-radius: 16px; padding: 12px; display: grid; text-decoration: none; background: #0e2535 }
+    nav a:first-child { background: linear-gradient(125deg, #ba492c, #922c20); border-color: #eeb171; color: #fff6dd; box-shadow: inset 0 0 0 3px #581e191f }
+    nav a:active { transform: translateY(2px) }
+    strong { font-size: 19px; letter-spacing: .08em }
+    small { font-size: 13px; font-variant-numeric: tabular-nums }
+    footer { margin: auto; padding: 0 18px; font-size: 13px; line-height: 1.9; color: #b0c6cf }
+    footer p { margin: 12px 0 0 }
+    @media (max-height: 540px) and (min-width: 640px) {
+      main { width: min(96%, 920px); display: grid; grid-template-columns: 1fr 1fr; align-items: center }
+      nav { margin: 12px auto }
+      h1 { font-size: 32px }
+      footer p { margin-top: 5px }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="cover.jpg" alt="岁君与小羊提灯踏云，身后是月下的山湖" width="1200" height="630">
+    <div>
+      <header>
+        <h1>太岁驾到</h1>
+        <p class="chapter">一灯入山 · V11</p>
+      </header>
+      <nav aria-label="选择游玩方式">
+        <a href="game.html"><strong>在线玩</strong><small>手机、电脑均可 · 免安装</small></a>
+        <a href="https://github.com/juguangrui-maker/shanjian-suiyin/releases/download/v11.0.1/taisui-v11.apk"><strong>下载安卓版 APK</strong><small>Android 8.0+ · 65.7 MiB · 可离线游玩</small></a>
+      </nav>
+      <footer>
+        画面卡顿？<a href="game.html#lite">切换轻量版</a>
+        <p>微信内无法下载时，请用系统浏览器打开。<br>网页版和安卓版各自保存进度，不互通。</p>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
